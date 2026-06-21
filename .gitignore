@@ -1,0 +1,42 @@
+# Secrets / config
+.env
+fragment_cookies.txt
+*.session
+
+# Local tooling
+.claude/
+
+# Database & backups
+database/*.db
+database/*.db-journal
+database/*.db-wal
+database/*.db-shm
+*.sqlite
+*.sqlite3
+backups/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Playwright / browser data
+.playwright/
+playwright-state/
+
+# Logs
+*.log
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
